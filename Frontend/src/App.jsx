@@ -7,8 +7,8 @@ function App() {
   return (
     <Router>
       <Routes>
-        <Route path='/Create-post' element={<CreatePost />} />
-        <Route path="/feed" element={<Feed />} />
+        <Route path='/create-posts' element={<CreatePost />} />
+        <Route path="/Feed" element={<Feed />} />
       </Routes>
     </Router>
   )
